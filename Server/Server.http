@@ -1,0 +1,20 @@
+@Server_HostAddress = https://localhost:7979
+
+GET {{Server_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{Server_HostAddress}}/todos/1
+Accept: application/json
+
+###
+
+POST {{Server_HostAddress}}/broadcast
+Accept: application/json
+Content-Type: application/json
+
+{
+  "message": "Test from Server.http !"
+}
+###
